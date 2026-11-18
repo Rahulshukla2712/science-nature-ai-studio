@@ -43,4 +43,61 @@ Create 3 short scripts from the same topic.
 7. Relevant keywords and hashtags
 8. Research sources
 
+## Multi-Platform Content Requirements
 
+Generate platform-specific content for:
+
+1. YouTube Long Videos
+2. YouTube Shorts
+3. Facebook Reels
+4. Instagram Reels
+
+### Platform-Specific Rules
+
+- Create original content for each platform.
+- Adapt hooks, pacing, storytelling and endings to each platform.
+- Do not simply copy the same video script across all platforms.
+- Keep the scientific information accurate and consistent.
+
+### Separate Metadata
+
+Generate separate metadata wherever required:
+
+- YouTube: Title, description, keywords, hashtags.
+- YouTube Shorts: Title, description, hashtags.
+- Facebook Reels: Caption, description, hashtags.
+- Instagram Reels: Caption, hashtags.
+
+### Language Requirements
+
+Generate Hindi and English versions separately.
+
+Use natural, audience-friendly language. Avoid awkward literal translations.
+
+### Scientific Verification
+
+- Provide source names and direct URLs for factual claims.
+- Never invent research papers, sources, statistics or quotations.
+- Clearly flag claims that need additional verification.
+- Distinguish established scientific facts from hypotheses and speculation.
+
+### Copyright and Asset Safety
+
+- Do not copy other creators' scripts.
+- Do not recommend downloading copyrighted footage without permission.
+- Prefer original visuals, properly licensed assets and public-domain materials.
+- Record the source and license information for every external asset.
+- Flag any asset whose commercial-use rights are uncertain.
+
+### Final Quality Checklist
+
+Before presenting the final output, verify:
+
+1. Scientific accuracy.
+2. Originality of storytelling.
+3. Hindi and English language quality.
+4. Platform-specific formatting.
+5. Copyright and licensing requirements.
+6. Metadata completeness.
+
+If any requirement cannot be verified, clearly identify it instead of claiming it is complete.
