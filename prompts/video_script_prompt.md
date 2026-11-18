@@ -55,15 +55,22 @@ Create 3 original Hindi and 3 original English Reel scripts.
 - Include sources for factual claims.
 
 ## Output
-1. Hindi documentary script
-2. English documentary script
-3. Three Hindi Shorts scripts
-4. Three English Shorts scripts
-5. Video title suggestions
-6. Video descriptions
-7. Relevant keywords and hashtags
-8. Research sources
 
+1. Hindi documentary script (8–15 minutes).
+2. English documentary script (8–15 minutes).
+3. Three Hindi YouTube Shorts scripts.
+4. Three English YouTube Shorts scripts.
+5. Three Hindi Facebook Reels scripts.
+6. Three English Facebook Reels scripts.
+7. Three Hindi Instagram Reels scripts.
+8. Three English Instagram Reels scripts.
+9. Separate platform-specific titles and descriptions.
+10. Facebook and Instagram captions.
+11. Relevant keywords and hashtags for each platform.
+12. Scientific research sources with direct URLs.
+13. Copyright and asset licensing information.
+14. Final quality verification report.
+    
 ## Multi-Platform Content Requirements
 
 Generate platform-specific content for:
