@@ -27,6 +27,27 @@ Create 3 short scripts from the same topic.
 - One interesting scientific fact
 - Engaging ending
 
+## Facebook Reels
+
+Create 3 original Hindi and 3 original English Reel scripts.
+
+- Duration: 30–60 seconds each.
+- Strong opening hook.
+- One engaging scientific fact.
+- Original storytelling.
+- Platform-appropriate ending.
+
+## Instagram Reels
+
+Create 3 original Hindi and 3 original English Reel scripts.
+
+- Duration: 30–60 seconds each.
+- Strong visual opening.
+- Engaging scientific explanation.
+- Original storytelling.
+- Platform-appropriate ending.
+
+
 ## Research Rules
 - Use scientifically reliable information.
 - Never invent facts or statistics.
